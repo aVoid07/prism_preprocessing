@@ -1,0 +1,17 @@
+# Core Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.1
+noisereduce>=3.0.0
+
+# Numerical Computing
+numpy>=1.24.0
+
+# Data Processing & Export
+pandas>=2.0.0
+
+# Progress Tracking
+tqdm>=4.65.0
+
+# Model Dependencies (install when ready for production)
+# audioset-tagging-cnn  # PANNs model
+# essentia               # Chromaprint/acoustic fingerprinting
